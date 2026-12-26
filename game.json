@@ -1,0 +1,13 @@
+{
+  "repo": "Fallout3iOS",
+  "revision": "ce783ad89326337635afdef458ae135ffdaf03a9",
+  "title": "Fallout 3",
+  "disc": "1",
+  "media": "66420EB4",
+  "files": [
+    {
+      "path": "default.xex",
+      "sha256": "a8c568e5ded73479eb901d913af83634cb33a66331cea9f1c090059a88d56396"
+    }
+  ]
+}
